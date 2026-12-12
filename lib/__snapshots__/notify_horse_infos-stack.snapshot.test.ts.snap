@@ -291,11 +291,6 @@ exports[`NotifyHorseInfosStack Snapshot Tests > should match snapshot for IAM ro
                     ],
                   },
                 },
-                "StringEquals": {
-                  "aws:SourceAccount": {
-                    "Ref": "AWS::AccountId",
-                  },
-                },
               },
               "Effect": "Allow",
               "Principal": {
@@ -688,11 +683,6 @@ exports[`NotifyHorseInfosStack Snapshot Tests > should match snapshot for comple
                         ":stateMachine:*",
                       ],
                     ],
-                  },
-                },
-                "StringEquals": {
-                  "aws:SourceAccount": {
-                    "Ref": "AWS::AccountId",
                   },
                 },
               },
