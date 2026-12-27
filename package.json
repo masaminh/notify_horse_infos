@@ -21,6 +21,7 @@
     "@types/aws-lambda": "^8.10.166",
     "@types/luxon": "^3.7.6",
     "@types/node": "^24",
+    "@typescript/native": "npm:typescript@^7.1.2",
     "@vitest/coverage-v8": "^5.1.2",
     "aws-cdk": "^2.1151.0",
     "constructs": "^10.8.1",
@@ -28,8 +29,8 @@
     "eslint": "^10",
     "eslint-config-flat-gitignore": "^2.4.0",
     "neostandard": "^0.14.2",
-    "ts-node": "^10.9.2",
-    "typescript": "~6.0",
+    "tsx": "^4.23.16",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
     "vitest": "^5.0.5"
   },
   "dependencies": {
